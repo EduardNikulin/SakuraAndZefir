@@ -1,0 +1,6 @@
+bin/
+.vs/
+*.user
+*.ini
+*.pdb
+Thumbs.db
