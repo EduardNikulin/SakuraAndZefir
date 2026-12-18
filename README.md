@@ -69,3 +69,5 @@
 ## Благодарности
 
 Эффект лепестков адаптирован из [Desktop Weather 1.2](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/desktop-snowfall.wh.cpp) автора [mikybuilds](https://github.com/mikybuilds). Для модов без отдельной лицензии в [коллекции Windhawk](https://github.com/ramensoftware/windhawk-mods#contributing) действует MIT. [Уведомление и текст лицензии](THIRD_PARTY_NOTICES.txt). Иллюстрации персонажей созданы с помощью генерации изображений.
+
+Для вопросов, багов и пожеланий тг: @N_E_V_4
